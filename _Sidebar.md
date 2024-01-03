@@ -22,11 +22,34 @@
 
 ### 사용자 가이드
 <ul>
-<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a></li>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">로그인/회원가입</a></li>
 </ul>
 
-## FE 개발 기록
-### 회의록
-### 멘토링
-### 기술 공부
-### 회고록
+### FE 개발 기록
+<details>
+<summary>🧑🏻‍💻 회의록</summary>
+<ul>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🧑🏻‍💻 멘토링</summary>
+<ul>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🧑🏻‍💻 기술 공부</summary>
+<ul>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🧑🏻‍💻 회고록</summary>
+<ul>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a></li>
+</ul>
+</details>
