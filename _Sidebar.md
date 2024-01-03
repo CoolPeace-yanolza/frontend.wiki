@@ -20,8 +20,10 @@
 </ul>
 </details>
 
-## 사용자 가이드
-### 로그인
+### 사용자 가이드
+<ul>
+<li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a></li>
+</ul>
 
 ## FE 개발 기록
 ### 회의록
