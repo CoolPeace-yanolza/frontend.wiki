@@ -1,4 +1,5 @@
 ### 팀 소개
+---
 <details>
 <summary>🧃 쿨피스</summary>
 <ul>
