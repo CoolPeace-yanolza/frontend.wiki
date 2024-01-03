@@ -1,4 +1,4 @@
-# 팀 소개
+# 팀 소개 🙌🏻
 
 <details>
 <summary>🧃 쿨피스</summary>
@@ -21,12 +21,12 @@
 </ul>
 </details>
 
-# 사용자 가이드
+# 사용자 가이드 📜
 <ul>
 <li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">로그인/회원가입</a></li>
 </ul>
 
-# FE 개발 기록
+# FE 개발 기록 ✍🏻
 <details>
 <summary>🧑🏻‍💻 회의록</summary>
 <ul>
