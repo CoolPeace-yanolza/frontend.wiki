@@ -1,7 +1,9 @@
 ## 팀 소개
 <details>
 <summary>쿨피스</summary>
+<div>
 * [Test](https://github.com/CoolPeace-yanolza/frontend/wiki/Test)
+</div>
 </details>
 
 ### 쿨피스 FE
