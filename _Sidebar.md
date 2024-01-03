@@ -1,6 +1,6 @@
 ## 팀 소개
 <details>
-<summary>쿨피스/summary>
+<summary>쿨피스</summary>
 * [Test](https://github.com/CoolPeace-yanolza/frontend/wiki/Test)
 </details>
 
