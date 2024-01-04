@@ -1,7 +1,7 @@
 # 팀 소개 🙌🏻
 
 <details>
-<summary>### 🧃 쿨피스</summary>
+<h3><summary>🧃 쿨피스</summary></h3>
 <ul>
 <li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a></li>
 </ul>
