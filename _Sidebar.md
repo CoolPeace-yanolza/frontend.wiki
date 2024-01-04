@@ -28,9 +28,12 @@
 </h3>
 
 # 사용자 가이드 📜
+
+<h3>
 <ul>
 <li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">로그인/회원가입</a></li>
 </ul>
+</h3>
 
 # FE 개발 기록 ✍🏻
 
