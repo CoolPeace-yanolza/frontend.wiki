@@ -1,11 +1,13 @@
 # 팀 소개 🙌🏻
 
+<h3>
 <details>
-<h3><summary>🧃 쿨피스</summary></h3>
+<summary>🧃 쿨피스</summary>
 <ul>
 <li><a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a></li>
 </ul>
 </details>
+</h3>
 
 <details>
 <summary>🧃 쿨피스 FE</summary>
