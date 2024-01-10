@@ -48,38 +48,11 @@
 
 # FE 개발 기록 ✍🏻
 
-<h3>
-  <details>
-  <summary>🧑🏻‍💻 회의록</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
-      </li>
-    </ul>
-  </details>
-</h3>
-
-<h3>
-  <details>
-  <summary>🧑🏻‍💻 멘토링</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
-      </li>
-    </ul>
-  </details>
-</h3>
-
-<h3>
-  <details>
-  <summary>🧑🏻‍💻 기술 공부</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
-      </li>
-    </ul>
-  </details>
-</h3>
+<ul>
+  <li>
+    <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
+  </li>
+</ul>
 
 <h3>
   <details>
