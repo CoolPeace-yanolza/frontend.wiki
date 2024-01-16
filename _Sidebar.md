@@ -1,7 +1,7 @@
 ### 🧃 쿨피스 FE
   <ul>
     <li>
-      <a href="https://www.notion.so/FE-2023-7-10-2024-01-30-2dea0f9120d842cd96e82789e09d0ccd?p=adb78e85671b4d80988cd08cb88a93cf&pm=s">쿨피스 FE 컨벤션</a>
+      <a href="https://sugar-gasoline-6bc.notion.site/FE-adb78e85671b4d80988cd08cb88a93cf">쿨피스 FE 컨벤션</a>
     </li>
   </ul>
 
