@@ -3,6 +3,9 @@
     <li>
       <a href="https://sugar-gasoline-6bc.notion.site/FE-adb78e85671b4d80988cd08cb88a93cf">쿨피스 FE 컨벤션</a>
     </li>
+    <li>
+      <a href="https://sugar-gasoline-6bc.notion.site/5c6f48673f124145b3322f60663d322e">쿨피스 초기 세팅 문서</a>
+    </li>
   </ul>
 
 ### 🧃 쿨피스 협업 링크
