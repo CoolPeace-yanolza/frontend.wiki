@@ -49,7 +49,7 @@
 ### 🧃 개발 기록
 <ul>
   <li>
-    <a href="/">사용자 경험에 대한 고민 - Concurrent UI</a>
+    <a href="https://sugar-gasoline-6bc.notion.site/Concurrent-UI-2cdb9c4bbea24c669af2f630657e9a41">사용자 경험에 대한 고민 - Concurrent UI</a>
   </li>
 </ul>
 
