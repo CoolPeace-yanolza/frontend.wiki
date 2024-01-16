@@ -1,52 +1,73 @@
-# 팀 소개 🙌🏻
-
-<h3>
-  <details>
-  <summary>🧃 쿨피스 FE</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a>
-      </li>
-    </ul>
-  </details>
-</h3>
-
-<h3>
-  <details>
-  <summary>🧃 협업 링크</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">Test</a>
-      </li>
-    </ul>
-  </details>
-</h3>
-
-# 사용자 가이드 📜
-
-<h3>
+### 🧃 쿨피스 FE
   <ul>
     <li>
-      <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">로그인/회원가입</a>
+      <a href="/">컨벤션</a>
     </li>
   </ul>
-</h3>
 
-# FE 개발 기록 ✍🏻
-
+### 🧃 쿨피스 협업 링크
 <ul>
   <li>
-    <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
+    <a href="https://www.erdcloud.com/d/ogo8LjndLR97WvATR">ERD</a>
+  </li>
+  <li>
+    <a href="https://coolpeace.store/swagger-ui/index.html">API 문서</a>
+  </li>
+  <li>
+    <a href="https://www.notion.so/PRD-b878fa4630104a7ea2b3a5ffb6b55569">PRD</a>
+  </li>
+  <li>
+    <a href="https://www.figma.com/file/ooQeihx5Awy7z9SQLMk7j9/%5B3%EC%A1%B0%5D-230108-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80?type=design&node-id=2497-47005&mode=design&t=LkQRPwSzzPfQEUBs-0">Figma</a>
   </li>
 </ul>
 
-<h3>
-  <details>
-  <summary>🧑🏻‍💻 회고록</summary>
-    <ul>
-      <li>
-      <a href="https://github.com/CoolPeace-yanolza/frontend/wiki/Test">1 회차</a>
-      </li>
-    </ul>
-  </details>
-</h3>
+### 🧃 쿨피스 구현 사항
+<ul>
+  <li>
+    <a href="/">로그인/회원가입</a>
+  </li>
+  <li>
+    <a href="/">대쉬보드</a>
+  </li>
+  <li>
+    <a href="/">누적 리포트</a>
+  </li>
+  <li>
+    <a href="/">쿠폰 조회</a>
+  </li>
+  <li>
+    <a href="/">쿠폰 등록</a>
+  </li>
+  <li>
+    <a href="/">정산 관리</a>
+  </li>
+</ul>
+
+### 🧃 개발 기록
+<ul>
+  <li>
+    <a href="/">Concurrent UI</a>
+  </li>
+</ul>
+
+### 🧃 회고록
+<ul>
+  <li>
+    <a href="/">김다빈</a>
+  </li>
+  <li>
+    <a href="/">김특희</a>
+  </li>
+  <li>
+    <a href="/">정지오</a>
+  </li>
+  <li>
+    <a href="/">정진주</a>
+  </li>
+  <li>
+    <a href="/">최지훈</a>
+  </li>
+  <li>
+    <a href="/">한은지</a>
+  </li>
+</ul>
