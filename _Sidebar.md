@@ -24,53 +24,9 @@
   </li>
 </ul>
 
-### 🧃 쿨피스 기능 설명
-<ul>
-  <li>
-    <a href="/">로그인/회원가입</a>
-  </li>
-  <li>
-    <a href="/">대쉬보드</a>
-  </li>
-  <li>
-    <a href="/">누적 리포트</a>
-  </li>
-  <li>
-    <a href="/">쿠폰 조회</a>
-  </li>
-  <li>
-    <a href="/">쿠폰 등록</a>
-  </li>
-  <li>
-    <a href="/">정산 관리</a>
-  </li>
-</ul>
-
 ### 🧃 개발 기록
 <ul>
   <li>
     <a href="https://sugar-gasoline-6bc.notion.site/Concurrent-UI-2cdb9c4bbea24c669af2f630657e9a41">사용자 경험에 대한 고민 - Concurrent UI</a>
-  </li>
-</ul>
-
-### 🧃 회고록
-<ul>
-  <li>
-    <a href="/">김다빈</a>
-  </li>
-  <li>
-    <a href="/">김특희</a>
-  </li>
-  <li>
-    <a href="/">정지오</a>
-  </li>
-  <li>
-    <a href="/">정진주</a>
-  </li>
-  <li>
-    <a href="/">최지훈</a>
-  </li>
-  <li>
-    <a href="/">한은지</a>
   </li>
 </ul>
